@@ -67,11 +67,11 @@ jobs:
           sudo apt-get install -y clang cmake libgtk-3-dev ninja-build libayatana-appindicator3-dev libasound2-dev
         shell: bash
 
-      - name: Set up JDK 17
+      - name: Set up JDK 21
         if: steps.exists.outputs.exists == 'false'
         uses: actions/setup-java@v4
         with:
-          java-version: '17'
+          java-version: '21'
           distribution: 'temurin'
 
       - name: Set up Flutter
